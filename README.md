@@ -1,38 +1,63 @@
-# 🎾 Tennis Stats Regression Analysis
+# Tennis Ace Analysis
 
-This project explores the relationship between various tennis performance metrics and player earnings using linear regression. By analyzing features like serve statistics, break point opportunities, and return points, we aim to predict a player's winnings and understand which factors contribute most to success.
+Sports analytics and machine learning project exploring professional tennis player performance using regression models, statistical analysis, and data visualization.
 
----
+## Project Overview
 
-## 📂 Project Structure
+This project analyzes professional tennis player statistics to investigate relationships between player performance metrics and competitive outcomes.
 
-- `tennis_stats.csv`: Dataset containing player statistics and earnings
-- `tennis_analysis.py`: Python script performing exploratory analysis and regression modeling
-- `README.md`: Project overview and instructions
+Using exploratory data analysis and regression modeling, the project examines how different variables may influence rankings, wins, losses, and overall player success.
 
----
+## Project Goals
 
-## 📊 Features Used
+- Explore professional tennis player datasets
+- Analyze statistical relationships between performance metrics
+- Visualize correlations and trends
+- Build regression models for predictive analysis
+- Practice machine learning workflows and feature analysis
 
-The analysis includes:
-- Single-feature regressions (e.g., `FirstServe`, `FirstServeReturnPointsWon`)
-- Two-feature regressions (e.g., `BreakPointsOpportunities` + `FirstServeReturnPointsWon`)
-- Multi-feature regression using a comprehensive set of performance metrics
+## Technologies Used
 
----
-
-## 🧪 Tools & Libraries
-
-- Python 3
+- Python
 - pandas
+- NumPy
 - matplotlib
+- seaborn
 - scikit-learn
+- Jupyter Notebook
 
----
+## Machine Learning Focus
 
-## 🚀 How to Run
+The project includes:
+- Exploratory data analysis (EDA)
+- Correlation analysis
+- Feature relationship visualization
+- Linear regression modeling
+- Model evaluation
+- Predictive analytics
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/tennis-stats-project.git
-   cd tennis-stats-project
+## Analytical Workflow
+
+1. Load and inspect dataset
+2. Clean and preprocess data
+3. Visualize correlations and distributions
+4. Explore feature relationships
+5. Split training and testing datasets
+6. Train regression models
+7. Evaluate predictive performance
+
+## Repository Structure
+
+tennis_ace_analysis/
+│
+├── tennis_ace_analysis.ipynb
+├── README.md
+└── requirements.txt
+
+## Dataset Notice
+
+Datasets used in this project may originate from educational platforms or publicly available sports statistics sources and may not be included directly in this repository.
+
+## Author
+
+Lydia L
